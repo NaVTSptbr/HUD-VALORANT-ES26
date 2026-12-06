@@ -1,0 +1,18 @@
+{
+  "servidor": "https://na.valospectra.com:5200",
+  "mapbanServidor": "https://mapban-socket.valospectra.com",
+  "statsServidor": "https://stats.valospectra.com",
+  "extrasServidor": "https://eu-extras.valospectra.com",
+  "recursos": "Resources/",
+  "logo": "Resources/Logos/es26.png",
+  "patrocinadores": [],
+  "trocaPatrocinio": 6,
+  "fase": "",
+  "camera": true,
+  "listenIn": true,
+  "destaque1x1": true,
+  "quadroVitoria": true,
+  "corPorLado": true,
+  "tema": "es26",
+  "videosPatrocinio": true
+}
