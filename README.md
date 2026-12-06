@@ -132,3 +132,7 @@ Neste repositório o tema já vem ligado no `config/config.json` (`"tema": "es26
 
 A caixa de patrocínio (canto superior direito) pode tocar vídeos em vez de imagens: cada vídeo toca inteiro, preenchendo a caixa, e passa para o próximo, em loop. Coloque os arquivos em `Resources/Sponsors/Videos/` e liste os nomes em `Resources/Sponsors/Videos/lista.json`. Neste repositório já vem ligado (`"videosPatrocinio": true` no `config/config.json`); em outra instalação, ligue com `&videos` no link. Também dá para passar a lista direto: `&videos=a.webm,b.webm`. Prefira `.webm` (VP9) ou `.mp4` (H.264) em 16:9; a caixa mostra a faixa do meio do vídeo.
 
+### Página de teste (como o /testing do Spectra)
+
+Abra `teste/` (ex.: `https://navtsptbr.github.io/<repositório>/teste/`) para ver a HUD com dados simulados por cima de imagens do jogo sem a HUD do observador (os mesmos fundos do `/testing` do Spectra, licença ELv2). Os botões no topo trocam a fase (compra, combate, fim da rodada), plantam/detonam/desarmam a spike, criam um 1x1, trocam os lados, abrem as pausas e a seleção de agentes, param a simulação e trocam o fundo. `H` esconde e mostra os botões. Não precisa do Spectra Client nem de código de partida.
+
