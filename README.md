@@ -5,7 +5,7 @@ Variação da [HUD NaVTSTYLE](https://github.com/NaVTSptbr/HUD-VALORANT-NAVTSTYL
 - **Cores da marca no lugar das do jogo:** ataque em Amarelo ES `#FFB300`, defesa em Azul ES `#0C15AE` (`#3C4BFF` em linhas e vida sobre o escuro), base escura `#03051C`, detalhes em branco. A cor segue o lado e troca no intervalo.
 - **Fontes da marca:** Oxanium (placar e números), Sora (nomes) e JetBrains Mono (rótulos), em `Resources/Fontes-ES26` (licença OFL).
 - **Logo do ES26** na caixa do torneio e na seleção de agentes (`Resources/Logos/es26.png`).
-- **Vídeos de patrocínio em loop** na caixa do canto superior direito: Looking, FESEE e SEJESP / Prefeitura de Aracaju (`Resources/Sponsors/Videos`).
+- **Vídeos de patrocínio em loop** na caixa do canto superior direito: Looking, FESEE, SEJESP / Prefeitura de Aracaju e o logo do ES26 (`Resources/Sponsors/Videos`).
 - Formas com cantos cortados e o movimento da marca (entrada `cubic-bezier(.16,1,.3,1)`, saída `cubic-bezier(.7,0,.84,0)`).
 
 Overlay de transmissão de Valorant no estilo VCT CN, em português, para usar com o [Spectra](https://valospectra.com). Ele funciona como o front do Spectra: um observador roda o **Spectra Client**, o **Spectra Server** monta o estado da partida, e esta HUD recebe tudo a cada 100 ms e desenha na tela.
